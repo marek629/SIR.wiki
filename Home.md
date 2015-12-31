@@ -4,4 +4,4 @@ Welcome to the SIR wiki!
 
 ## Raw Settings
 
-Raw settings was described [here](../Raw Settings).
+Raw settings was described [here](../Raw-Settings).
