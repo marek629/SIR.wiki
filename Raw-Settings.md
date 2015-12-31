@@ -6,7 +6,7 @@ For dcraw usage examples see [dcraw examples](http://www.camerahacker.com/Digita
 
 It is new  feature in 3.x series (pending at the moment) - you can use nice, user friendly tool in Basic tab. Tab bar is at bottom of Options window.
 
-![Raw Basic Settings](https://googledrive.com/host/0B9Il9AGwsKEvNnNhejRLczR1ZWs/sir_settings_raw_basic.png)
+![Raw Basic Settings](images/sir_settings_raw_basic.png)
 
 Note that since 3.0 release raw settings are available in SIR main window at conversion settings in Raw tab.
 
@@ -14,6 +14,6 @@ Note that since 3.0 release raw settings are available in SIR main window at con
 
 In Raw settings type dcraw executable file and dcraw arguments like on screenshot.
 
-![Raw Settings Window](https://googledrive.com/host/0B9Il9AGwsKEvNnNhejRLczR1ZWs/sir_settings_raw.png)
+![Raw Settings Window](images/sir_settings_raw.png)
 
 For dcraw usage examples see [dcraw examples](http://www.camerahacker.com/Digital/dcraw_by_example.shtml).
